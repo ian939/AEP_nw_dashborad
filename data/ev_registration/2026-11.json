@@ -1,0 +1,14 @@
+{
+  "year_month": "2026-11",
+  "monthly_new": {
+    "total_vehicles": 142635,
+    "total_ev": 31946,
+    "passenger_ev": 21362,
+    "commercial_ev": 10584
+  },
+  "cumulative": {
+    "total_ev": 1260309,
+    "passenger_ev": 1023567,
+    "commercial_ev": 236742
+  }
+}
